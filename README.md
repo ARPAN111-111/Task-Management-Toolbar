@@ -11,3 +11,20 @@ A full-stack workspace built around the **TaskFlow** application, pairing a mode
 | Animations | Framer Motion | `^14.3.0` |
 | Icons | Lucide React | `^1.59.0` |
 | Linting | ESLint | Configured via `npm run lint` |
+
+## Repository Structure
+
+```text
+Task-Management-Toolbar/
+├── .github/                  # Issue/PR templates, Dependabot, CI workflows
+├── docs/                     # Setup, architecture, and troubleshooting guides
+├── TaskFlow/
+│   ├── frontend/             # React + Vite UI (package.json, index.css, source files)
+│   └── backend/              # Backend service workspace (package.json, API files)
+├── .editorconfig
+├── .prettierrc.json
+├── CHANGELOG.md
+├── CONTRIBUTING.md
+├── LICENSE
+└── README.md
+```
