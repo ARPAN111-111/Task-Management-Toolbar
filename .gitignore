@@ -1,0 +1,21 @@
+﻿# Dependencies
+node_modules/
+TaskFlow/frontend/node_modules/
+TaskFlow/backend/node_modules/
+
+# Build outputs
+dist/
+build/
+.vite/
+
+# Environment & secrets
+.env
+.env.*
+!.env.example
+
+# Logs & OS files
+*.log
+npm-debug.log*
+.DS_Store
+Thumbs.db
+.vscode/
