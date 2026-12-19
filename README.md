@@ -45,3 +45,16 @@ npm run dev
 | `npm run build` | Generate production build |
 | `npm run lint` | Run ESLint across frontend source files |
 | `npm run preview` | Preview the production build locally |
+
+## Documentation & Policies
+
+- [Documentation Hub](docs/README.md)
+- [Local Development Setup](docs/setup/local-development.md)
+- [Troubleshooting Guide](docs/setup/troubleshooting.md)
+- [Contributing Guidelines](CONTRIBUTING.md)
+- [Security Policy](SECURITY.md)
+- [Changelog](CHANGELOG.md)
+
+## License
+
+Released under the [MIT License](LICENSE).
