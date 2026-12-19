@@ -1,0 +1,15 @@
+﻿### Health Check (adjust port and route to match backend)
+GET http://localhost:3000/api/health
+
+### List Tasks
+GET http://localhost:3000/api/tasks
+
+### Create Task
+POST http://localhost:3000/api/tasks
+Content-Type: application/json
+
+{
+  "title": "Verify toolbar build",
+  "status": "todo"
+}
+
