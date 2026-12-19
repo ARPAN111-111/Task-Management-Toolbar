@@ -28,3 +28,20 @@ Task-Management-Toolbar/
 ├── LICENSE
 └── README.md
 ```
+
+## Getting Started (Frontend)
+
+```bash
+cd TaskFlow/frontend
+npm install
+npm run dev
+```
+
+### Available Frontend Scripts
+
+| Command | Action |
+| :--- | :--- |
+| `npm run dev` | Start Vite development server |
+| `npm run build` | Generate production build |
+| `npm run lint` | Run ESLint across frontend source files |
+| `npm run preview` | Preview the production build locally |
